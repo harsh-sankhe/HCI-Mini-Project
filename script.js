@@ -89,14 +89,7 @@
         'FastAPI',
         'Streamlit',
         'LangChain',
-        'LangGraph',
-        'Gemini',
-        'FAISS',
-        'BM25',
-        'Cross-Encoder',
-        'Sentence Transformers',
-        'PyMuPDF',
-        'SQLite'
+        'FAISS'
       ],
       repo: 'https://github.com/harsh-sankhe/Ragnify',
       demo: 'https://github.com/harsh-sankhe/Ragnify/releases/download/v1.0.0/Ragnify-Demo-Video.mov',
